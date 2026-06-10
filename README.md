@@ -18,10 +18,10 @@ The acronym system is also a custom solution based on a CSV file using a simple 
 * Basic Neovim configuration
 * Tinymist LSP integration
 * TypstPreview integration (`<leader>tp`)
-* TOC / Outline picker
-* Citation picker
-* Image picker
-* Acronym picker with in-line acronym creation
+* TOC / Outline picker (`<leader>to`)
+* Citation picker (`<leader>tc`)
+* Image picker (`<leader>ti`)
+* Acronym picker (`<leader>ta`) with in-line acronym creation (`<leader>an`)
 
 ## typst.toml
 
